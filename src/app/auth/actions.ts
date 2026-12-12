@@ -1,6 +1,6 @@
 "use server";
 
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import {
   DEMO_SESSION_COOKIE,
@@ -78,7 +78,12 @@ export async function signUpTeacherAction(
     };
   }
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const reqHeaders = await headers();
+  const host = reqHeaders.get("x-forwarded-host") || reqHeaders.get("host");
+  const proto = reqHeaders.get("x-forwarded-proto") || "https";
+  const siteUrl =
+    process.env.NEXT_PUBLIC_SITE_URL?.trim() ||
+    (host ? `${proto}://${host}` : "http://localhost:3000");
   const supabase = await createClient();
 
   const { data, error } = await supabase.auth.signUp({
