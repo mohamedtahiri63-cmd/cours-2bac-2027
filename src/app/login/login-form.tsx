@@ -56,14 +56,14 @@ export function LoginForm({
         <div>
           <Link href="/" className="inline-flex items-center gap-3">
             <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#C9A227] text-[#0F172A] font-extrabold text-lg shadow-lg">
-              ∫
+              MT
             </span>
             <div>
               <p className="font-bold tracking-wide text-white">
-                COURS 2BAC 2027
+                Pr. Mohamed Tahiri
               </p>
               <p className="text-xs text-[#C9A227]">
-                Mathématiques Interactives • PC &amp; SVT
+                Mathématiques • Lycée 2026 / 2027
               </p>
             </div>
           </Link>
@@ -118,11 +118,11 @@ export function LoginForm({
       <section className="flex items-center justify-center p-6 sm:p-10 bg-[#F8F7F4] text-[#0F172A]">
         <div className="w-full max-w-md">
           <div className="lg:hidden mb-8 flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0F172A] text-[#C9A227] font-extrabold text-lg">
-              ∫
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0F172A] text-[#C9A227] font-extrabold text-sm">
+              MT
             </span>
             <div>
-              <p className="font-bold text-[#0F172A]">COURS 2BAC 2027</p>
+              <p className="font-bold text-[#0F172A]">Pr. Mohamed Tahiri</p>
               <p className="text-xs text-[#64748B]">Espace Professeur</p>
             </div>
           </div>
@@ -144,7 +144,11 @@ export function LoginForm({
                     isConfigured ? "bg-[#15803D]" : "bg-[#C9A227]"
                   }`}
                 />
-                {isConfigured ? "Supabase Connecté" : "Mode Démo Local"}
+                {isConfigured
+                  ? "Supabase Connecté"
+                  : isDemoMode
+                    ? "Mode Démo Local"
+                    : "Configuration requise"}
               </span>
             </div>
 

@@ -1,11 +1,10 @@
 {
-  "name": "COURS 2BAC 2027 — Mathématiques Interactives",
-  "short_name": "COURS 2BAC",
-  "description": "Plateforme interactive d'enseignement des mathématiques 2BAC PC & SVT",
+  "name": "Pr. Mohamed Tahiri — Mathématiques Lycée",
+  "short_name": "Pr. Tahiri",
+  "description": "Portail pédagogique du Pr. Mohamed Tahiri : Cours, Devoirs Libres, Devoirs Surveillés et Examens Nationaux (TCSF, 1BAC, 2BAC).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0F172A",
   "theme_color": "#0F172A",
   "orientation": "any"
 }
-

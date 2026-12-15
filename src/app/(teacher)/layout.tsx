@@ -38,13 +38,13 @@ export default async function TeacherLayout({
       <aside className="w-68 shrink-0 bg-[#0F172A] text-white hidden md:flex flex-col justify-between border-r border-white/10">
         <div>
           <div className="p-6 border-b border-white/10">
-            <Link href="/dashboard" className="flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C9A227] text-[#0F172A] font-extrabold text-lg">
-                ∫
+            <Link href="/" className="flex items-center gap-3">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#C9A227] text-[#0F172A] font-extrabold text-base">
+                MT
               </span>
               <div>
                 <p className="font-bold tracking-wide text-sm">
-                  COURS 2BAC 2027
+                  Pr. Mohamed Tahiri
                 </p>
                 <p className="text-[11px] text-[#E5C158]">Espace Professeur</p>
               </div>

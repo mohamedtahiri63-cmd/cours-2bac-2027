@@ -17,7 +17,7 @@ export const config = {
      * - _next/image (optimisation d'images)
      * - favicon.ico, manifest.json et fichiers médias courants
      */
-    "/((?!_next/static|_next/image|favicon.ico|manifest.json|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|manifest.json|.*\\.(?:svg|png|jpg|jpeg|gif|webp|pdf)$).*)",
   ],
 };
 

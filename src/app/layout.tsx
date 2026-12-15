@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "COURS 2BAC 2027 — Plateforme interactive de mathématiques",
+  title: "Pr. Mohamed Tahiri — Mathématiques au Lycée (TCSF, 1BAC, 2BAC)",
   description:
-    "Enseignement interactif des mathématiques au lycée marocain (2BAC PC & SVT) : présentations vidéoprojecteur et participation élèves en temps réel.",
+    "Site web officiel du Pr. Mohamed Tahiri : Cours de mathématiques LaTeX, Devoirs Libres (2BACSEF, 2BACSM, 1BAC, TCSF), Devoirs Surveillés, Examens Nationaux et séances interactives.",
   manifest: "/manifest.json",
 };
 
@@ -25,4 +25,3 @@ export default function RootLayout({
     </html>
   );
 }
-

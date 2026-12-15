@@ -77,8 +77,8 @@ export async function getAuthenticatedTeacher(): Promise<AuthenticatedTeacher | 
     return {
       id: teacherId,
       email,
-      fullName: profile?.full_name || email.split("@")[0] || "Professeur",
-      schoolName: profile?.school_name || "Lycée — 2BAC Maths",
+      fullName: profile?.full_name || email.split("@")[0] || "Pr. Mohamed Tahiri",
+      schoolName: profile?.school_name || "Lycée Qualifiant — Mathématiques",
       mode: "supabase",
     };
   }
@@ -89,9 +89,9 @@ export async function getAuthenticatedTeacher(): Promise<AuthenticatedTeacher | 
     if (demoCookie === "active") {
       return {
         id: "demo-teacher-2bac",
-        email: "prof.maths@lycee-2bac.ma",
-        fullName: "Pr. Youssef El Amrani",
-        schoolName: "Lycée Qualifiant — 2BAC PC & SVT",
+        email: "contact@pr-mohamed-tahiri.ma",
+        fullName: "Pr. Mohamed Tahiri",
+        schoolName: "Lycée Qualifiant — Mathématiques BIOF",
         mode: "demo",
       };
     }
